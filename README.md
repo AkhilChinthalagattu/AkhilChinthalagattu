@@ -1,4 +1,4 @@
 ## Hi there 👋
 
-!(./wind-4737.gif)
+!(https://github.com/AkhilChinthalagattu/AkhilChinthalagattu/blob/main/wind-4737.gif)
 
