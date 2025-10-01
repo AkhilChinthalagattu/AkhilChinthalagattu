@@ -1,7 +1,7 @@
 ## ᴬᵗᵗᵉⁿᵗⁱᵒⁿ ⁱˢ ᵃˡˡ ʸᵒᵘ ⁿᵉᵉᵈ 😉
 
 <div align="center">
-  ![GIF](https://github.com/AkhilChinthalagattu/AkhilChinthalagattu/blob/main/ezgif-715f8aebc84a55.gif)
+ <img src="https://github.com/AkhilChinthalagattu/AkhilChinthalagattu/blob/main/ezgif-715f8aebc84a55.gif"  />
 </div>
 
 <div align="center">
